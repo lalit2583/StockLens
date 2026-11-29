@@ -77,7 +77,7 @@ def run_batch_ingest(max_companies: Optional[int] = None, delay_between_requests
     Skips any ticker already present in ChromaDB.
     """
     print("=" * 70)
-    print("🏛️ ChanakyaAI: One-Time Nifty 50 Batch Transcript Ingestion Pipeline")
+    print("🏛️ StockLens: One-Time Nifty 50 Batch Transcript Ingestion Pipeline")
     print("=" * 70)
 
     already_indexed = get_already_indexed_tickers()

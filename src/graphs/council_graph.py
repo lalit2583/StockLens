@@ -84,7 +84,7 @@ def confcall_analyst_node(state: CouncilState) -> dict:
     }
 
 # -----------------------------------------------------------------------------
-# Node 4: Chanakya Verdict Synthesizer
+# Node 4: StockLens Verdict Synthesizer
 # -----------------------------------------------------------------------------
 def synthesizer_node(state: CouncilState) -> dict:
     ticker = state["ticker"]

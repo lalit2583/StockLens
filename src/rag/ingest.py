@@ -15,7 +15,7 @@ def ingest_pdf_transcript(
     fiscal_year: Optional[str] = "FY25"
 ) -> dict:
     """
-    Ingests an earnings call transcript PDF into ChanakyaAI's ChromaDB.
+    Ingests an earnings call transcript PDF into StockLens's ChromaDB.
     Chunks text preserving page metadata and ticker tags.
     """
     normalized_ticker = ticker.strip().upper().replace(".NS", "").replace(".BO", "")

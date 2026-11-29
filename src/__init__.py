@@ -1,1 +1,1 @@
-# ChanakyaAI Package
+# StockLens Package

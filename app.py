@@ -115,7 +115,7 @@ else:
 
     # Specialized Lenses Tabs
     tab1, tab2, tab3, tab4, tab5 = st.tabs([
-        "👔 Chanakya Multi-Agent Council",
+        "👔 StockLens Multi-Agent Council",
         "📑 ConfCall Intelligence (Hybrid CRAG)",
         "🏆 Nifty 50 Guidance Screener",
         "🛡️ Human-in-the-Loop Trade Desk",
