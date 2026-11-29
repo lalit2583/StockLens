@@ -1,0 +1,67 @@
+# ==============================================================================
+# StockLens .gitignore
+# ==============================================================================
+
+# 1. Environment variables & Secrets (CRITICAL: never commit actual keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+
+# 2. Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 3. Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# 4. Large Data, Binary PDFs, and Chroma Vector Store
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+data/transcripts/*.pdf
+!data/transcripts/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+
+# 5. OS & IDE artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 6. Logs & Temp Files
+*.log
+scratch/
+tmp/
+.pytest_cache/
+.coverage
+htmlcov/
